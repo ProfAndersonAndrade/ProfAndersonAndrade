@@ -18,6 +18,17 @@ jobs:
       - name: Create profile directory
         run: mkdir -p profile
 
+      - name: Test Stats Token
+        env:
+          GH_TOKEN: ${{ secrets.STATS_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "ERRO: STATS_TOKEN não configurado"
+            exit 1
+          fi
+
+          gh api user --jq '.login'
+
       - name: Generate GitHub Stats
         uses: stats-organization/github-readme-stats-action@v2
         with:
