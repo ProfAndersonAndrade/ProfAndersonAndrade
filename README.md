@@ -31,15 +31,15 @@
 ## 📊 Estatísticas
 
 <div align="center">
-    <img 
+    <img
         alt="Estatísticas do GitHub"
         height="180"
-        src="./profile/stats.svg"
+        src="./profile/stats.svg?v=2"
     />
     <img
         alt="Linguagens mais utilizadas"
         height="180"
-        src="./profile/top-langs.svg"
+        src="./profile/top-langs.svg?v=2"
     />
 </div>
 
